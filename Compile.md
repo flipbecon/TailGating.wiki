@@ -1,0 +1,2 @@
+HI3559
+./configure --prefix=/media/desmod/Work/ffmpeg/Hisi --enable-cross-compile --arch=arm64 --target-os=linux --cc=aarch64-himix100-linux-gcc --strip=aarch64-himix100-linux-strip --ar=aarch64-himix100-linux-ar --ld=aarch64-himix100-linux-gcc
